@@ -1,0 +1,4 @@
+*.exe
+output/
+backup_c_files/
+generate_git_history.py
